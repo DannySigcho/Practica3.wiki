@@ -31,3 +31,18 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 * `mostrar_info_usuario`: Muestra toda la información disponible respecto a un usuario.
 * `filtrar_valores_unicos`: Utiliza `awk` para filtrar valores únicos de "Nombre completo de usuario", "Nombre de evento" e "Dirección IP".
 * `generar_archivo_csv`: Filtra los eventos y marcas de tiempo correspondientes a un usuario y los guarda en un archivo CSV con el nombre formateado como` usuario-fechaActual.csv`.
+## Menú principal:
+* El menú principal presenta las opciones disponibles y solicita al usuario que seleccione una opción.
+* Dependiendo de la opción seleccionada, se llama a la función correspondiente.
+* La opción 9 permite salir del menú.
+## Cómo usar el script:
+1. Guardar el script:
+* Guarda el script en un archivo, por ejemplo, `menu.sh`.
+2. Dar permisos de ejecución:
+* Abre una terminal y navega hasta el directorio donde guardaste el archivo `menu.sh`.
+* Ejecuta el siguiente comando para dar permisos de ejecución al script:
+`chmod +x menu.sh`
+## Ejecutar el script:
+* Ejecuta el script con el siguiente comando:
+`./menu.sh`
+## Transferir el Archivo CSV Fuera del Servidor
