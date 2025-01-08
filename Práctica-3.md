@@ -1,2 +1,3 @@
 # Resumen
 Este script bash proporciona un menú interactivo para administrar usuarios y grupos en el sistema, así como para procesar un archivo logs.csv. Las opciones del menú permiten listar usuarios y grupos existentes, mostrar terminales disponibles, verificar la pertenencia de usuarios a grupos y viceversa, y obtener información detallada sobre un usuario específico. Además, el script filtra valores únicos de "Nombre completo de usuario", "Nombre de evento" e "Dirección IP" del archivo logs.csv, y genera un archivo CSV con los eventos y marcas de tiempo de un usuario seleccionado, el cual puede ser transferido fuera del servidor para su visualización en Excel.
+## Introducción
