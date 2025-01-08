@@ -17,3 +17,5 @@ El menú está diseñado para ser fácil de usar, permitiendo al usuario selecci
 ## Script Bash
 ### Crear el script:
 Abrimos el editor de texto favorito **VIM** o **NANO**
+`nano practica 3`
+`vim practica 3`
