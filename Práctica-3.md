@@ -13,3 +13,4 @@ El menú está diseñado para ser fácil de usar, permitiendo al usuario selecci
 ## Objetivos Específicos
 * Automatizar la extracción y visualización de información de texto mediante scripts.
 * Evaluar un correcto funcionamiento de scripts desarrollados en bash aplicando criterios de adaptabilidad a cambios futuros.
+# **Desarrollo**
