@@ -19,3 +19,15 @@ El menú está diseñado para ser fácil de usar, permitiendo al usuario selecci
 Abrimos el editor de texto favorito **VIM** o **NANO**
 `nano practica 3`
 `vim practica 3`
+## Explicación del script:
+1. Verificación del archivo `logs.csv`
+* El script verifica si el archivo `logs.csv` existe. Si no existe, muestra un mensaje de error y sale.
+## Funciones:
+* `listar_usuarios`: Lista todos los usuarios en el sistema.
+* `listar_grupos`: Lista todos los grupos en el sistema.
+* `listar_terminales`: Lista todas las terminales disponibles en el sistema.
+* `mostrar_grupos_usuario`: Muestra los grupos a los que pertenece un usuario específico.
+* `mostrar_usuarios_grupo`: Muestra los usuarios de un grupo específico.
+* `mostrar_info_usuario`: Muestra toda la información disponible respecto a un usuario.
+* `filtrar_valores_unicos`: Utiliza `awk` para filtrar valores únicos de "Nombre completo de usuario", "Nombre de evento" e "Dirección IP".
+* `generar_archivo_csv`: Filtra los eventos y marcas de tiempo correspondientes a un usuario y los guarda en un archivo CSV con el nombre formateado como` usuario-fechaActual.csv`.
