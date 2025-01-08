@@ -60,4 +60,8 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 ![image](https://github.com/user-attachments/assets/9d0ee051-8ea2-4fb4-bf68-28587274dbae)
 
 ## Transferir el Archivo CSV Fuera del Servidor
+Para transferir el archivo CSV generado fuera del servidor, Tenemos dos opciones usar **scp** o **MobaXterm**.
+* Usando MobaXterm
+1. Abrir MobaXterm:
 
+Abrir MobaXterm en la máquina local.
