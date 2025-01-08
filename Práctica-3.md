@@ -46,3 +46,4 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 * Ejecutar el script con el siguiente comando:
 `./menu.sh`
 ## Transferir el Archivo CSV Fuera del Servidor
+![image](https://github.com/user-attachments/assets/d81ce4df-205f-4c86-96d6-a1096d1b6c81)
