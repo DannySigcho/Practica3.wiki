@@ -7,3 +7,9 @@ Además de las funcionalidades de **AWK**, el script incluye opciones para lista
 
 El menú está diseñado para ser fácil de usar, permitiendo al usuario seleccionar opciones mediante la entrada desde el teclado y validando la existencia de usuarios y grupos antes de realizar cualquier acción. Una vez generado, el archivo CSV puede ser transferido fuera del servidor y abierto en Microsoft Excel para su visualización y análisis.
 # **Objetivos**
+## Objetivo General
+* Desarrollar script en bash dentro del entorno de Linux para la automatización de tareas de procesamiento de texto y extracción de información 
+  del sistema.
+## Objetivos Específicos
+* Automatizar la extracción y visualización de información de texto mediante scripts.
+* Evaluar un correcto funcionamiento de scripts desarrollados en bash aplicando criterios de adaptabilidad a cambios futuros.
