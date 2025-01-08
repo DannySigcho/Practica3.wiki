@@ -42,12 +42,18 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 ## Cómo usar el script:
 1. Guardar el script:
 * Guardar el script en un archivo, por ejemplo, `practica3.sh`.
+![image](https://github.com/user-attachments/assets/8d5a3eca-5819-48f8-a92a-4d3e66ad3a7d)
+
 2. Dar permisos de ejecución:
 * Abrir una terminal y navegar hasta el directorio donde se guardo el archivo `practica3.sh`.
 * Ejecutar el siguiente comando para dar permisos de ejecución al script:
-`chmod +x menu.sh`
+`chmod +x practica3.sh`
+![image](https://github.com/user-attachments/assets/14b2a6d5-1fc1-4924-b239-e77af7a5ed46)
+
 ## Ejecutar el script:
 * Ejecutar el script con el siguiente comando:
 `./practica3.sh`
+![image](https://github.com/user-attachments/assets/9d0ee051-8ea2-4fb4-bf68-28587274dbae)
+
 ## Transferir el Archivo CSV Fuera del Servidor
 
