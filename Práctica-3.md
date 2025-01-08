@@ -16,4 +16,4 @@ El menú está diseñado para ser fácil de usar, permitiendo al usuario selecci
 # **Desarrollo**
 ## Script Bash
 ### Crear el script:
-Abrimos el editor de texto favorito **VIM** o **NANO** y escribe el siguiente código:
+Abrimos el editor de texto favorito **VIM** o **NANO**
