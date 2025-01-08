@@ -38,15 +38,16 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 * El menú principal presenta las opciones disponibles y solicita al usuario que seleccione una opción.
 * Dependiendo de la opción seleccionada, se llama a la función correspondiente.
 * La opción 9 permite salir del menú.
+![image](https://github.com/user-attachments/assets/632760bf-5283-4fb3-8f90-671a03c4cb5b)
 ## Cómo usar el script:
 1. Guardar el script:
-* Guardar el script en un archivo, por ejemplo, `menu.sh`.
+* Guardar el script en un archivo, por ejemplo, `practica3.sh`.
 2. Dar permisos de ejecución:
-* Abrir una terminal y navegar hasta el directorio donde se guardo el archivo `menu.sh`.
+* Abrir una terminal y navegar hasta el directorio donde se guardo el archivo `practica3.sh`.
 * Ejecutar el siguiente comando para dar permisos de ejecución al script:
 `chmod +x menu.sh`
 ## Ejecutar el script:
 * Ejecutar el script con el siguiente comando:
-`./menu.sh`
+`./practica3.sh`
 ## Transferir el Archivo CSV Fuera del Servidor
 
