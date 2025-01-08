@@ -97,3 +97,16 @@ Abrir MobaXterm en la máquina local.
 * Seleccionar el archivo CSV y ábrirlo.
 * Excel debería mostrar los datos correctamente separados por punto y coma (;).
 ![image](https://github.com/user-attachments/assets/8d7e1c7f-5c39-4f87-a449-9abd9c9f31d2)
+# Conclusiones
+* Este script bash con menú interactivo demuestra la efectividad de combinar herramientas como **awk** y comandos básicos de Unix/Linux para la administración de usuarios y grupos, así como para el procesamiento de datos en archivos CSV. **awk** se ha mostrado como una herramienta poderosa para filtrar y manipular datos de manera eficiente, permitiendo extraer información relevante y generar informes personalizados.
+
+* El menú proporciona una interfaz amigable para realizar diversas tareas administrativas, como listar usuarios y grupos, verificar pertenencias y obtener información detallada sobre usuarios específicos. Además, la capacidad de generar archivos CSV con datos filtrados y transferirlos fuera del servidor para su visualización en Excel añade una capa adicional de utilidad y flexibilidad.
+
+* Este enfoque no solo facilita la gestión de sistemas y análisis de datos, sino que también destaca la importancia de conocer y utilizar herramientas de línea de comandos para automatizar y optimizar tareas comunes en entornos Unix/Linux.
+# Recomendaciones
+1. **Documentación y Comentarios**: Añadir comentarios detallados en el código para explicar cada sección y función. Esto facilitará la comprensión y el mantenimiento del script por parte de otros usuarios o desarrolladores.
+2. **Manejo de Errores**: Implementar un manejo de errores más robusto para capturar y gestionar posibles fallos durante la ejecución del script, como problemas de permisos o archivos faltantes.
+3. **Validación de Entradas**: Asegurarse de que todas las entradas del usuario sean validadas adecuadamente para evitar errores y proporcionar mensajes claros cuando se ingresan datos incorrectos o inexistentes.
+4. **Seguridad**: Considerar aspectos de seguridad, como evitar la exposición de información sensible y asegurarse de que las operaciones que requieren privilegios de administrador se realicen de manera segura.
+# Referencias
+* [1] D. Lemonaki, «The Linux AWK Command – Linux and Unix Usage Syntax Examples», freeCodeCamp.org, 12 de octubre de 2021. https://www.freecodecamp.org/news/the-linux-awk-command-linux-and-unix-usage-syntax-examples/
