@@ -17,33 +17,33 @@ El menú está diseñado para ser fácil de usar, permitiendo al usuario selecci
 ## Script Bash
 ### Crear el script:
 Abrimos el editor de texto favorito **VIM** o **NANO** y escribe el siguiente código:
-`#!/bin/bash
+`!/bin/bash
 
-# Verificar si el archivo logs.csv existe
+ Verificar si el archivo logs.csv existe
 if [ ! -f logs.csv ]; then
     echo "El archivo logs.csv no existe."
     exit 1
 fi
 
-# Función para listar usuarios
+ Función para listar usuarios
 listar_usuarios() {
     echo "Lista de usuarios en el sistema:"
     cut -d: -f1 /etc/passwd
 }
 
-# Función para listar grupos
+ Función para listar grupos
 listar_grupos() {
     echo "Lista de grupos en el sistema:"
     cut -d: -f1 /etc/group
 }
 
-# Función para listar terminales
+ Función para listar terminales
 listar_terminales() {
     echo "Terminales disponibles en el sistema:"
     ls /dev/tty*
 }
 
-# Función para mostrar grupos de un usuario
+ Función para mostrar grupos de un usuario
 mostrar_grupos_usuario() {
     read -p "Ingrese el nombre de usuario: " usuario
     if id "$usuario" &>/dev/null; then
@@ -54,7 +54,7 @@ mostrar_grupos_usuario() {
     fi
 }
 
-# Función para mostrar usuarios de un grupo
+ Función para mostrar usuarios de un grupo
 mostrar_usuarios_grupo() {
     read -p "Ingrese el nombre del grupo: " grupo
     if getent group "$grupo" &>/dev/null; then
@@ -65,8 +65,8 @@ mostrar_usuarios_grupo() {
     fi
 }
 
-# Función para mostrar información de un usuario
-mostrar_info_usuario() {
+ Función para mostrar información de un usuario
+ostrar_info_usuario() {
     read -p "Ingrese el nombre de usuario: " usuario
     if id "$usuario" &>/dev/null; then
         echo "Información del usuario $usuario:"
@@ -85,7 +85,7 @@ mostrar_info_usuario() {
     fi
 }
 
-# Función para filtrar valores únicos
+ Función para filtrar valores únicos
 filtrar_valores_unicos() {
     echo "Nombres completos de usuarios:"
     awk -F, '{print $1}' logs.csv | sort | uniq
@@ -95,7 +95,7 @@ filtrar_valores_unicos() {
     awk -F, '{print $4}' logs.csv | sort | uniq
 }
 
-# Función para generar archivo CSV
+ Función para generar archivo CSV
 generar_archivo_csv() {
     read -p "Ingrese el nombre completo de usuario: " nombre_usuario
     if awk -F, -v usuario="$nombre_usuario" '$1 == usuario {print $2 ";" $3}' logs.csv > /dev/null; then
@@ -107,7 +107,7 @@ generar_archivo_csv() {
     fi
 }
 
-# Menú principal
+ Menú principal
 while true; do
     echo "Menú:"
     echo "1. Listar usuarios existentes en el sistema"
@@ -133,5 +133,4 @@ while true; do
         9) echo "Saliendo..."; break ;;
         *) echo "Opción inválida. Intente nuevamente." ;;
     esac
-done
-`
+done`
