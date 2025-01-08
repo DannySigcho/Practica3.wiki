@@ -61,7 +61,39 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 
 ## Transferir el Archivo CSV Fuera del Servidor
 Para transferir el archivo CSV generado fuera del servidor, Tenemos dos opciones usar **scp** o **MobaXterm**.
-* Usando MobaXterm
+## Usando MobaXterm
 1. Abrir MobaXterm:
 
 Abrir MobaXterm en la máquina local.
+
+![image](https://github.com/user-attachments/assets/3b776c44-b7fd-48c0-b307-c51048765c33)
+
+2. Conectar al servidor:
+* En la pestaña "Session", seleccionar "**FTP**" y dar clic en "**New session**".
+* En el campo "**Remote server**", ingresar la dirección IP o nombre de dominio del servidor.
+* En el campo "Specify username", ingresar el nombre de usuario en el servidor.
+* Dar clic en "OK" para conectar al servidor.
+
+![image](https://github.com/user-attachments/assets/1f18d978-3498-4f7e-8f29-89c2351a9393)
+
+3. Transferir el archivo:
+* En la ventana de MobaXterm, verás dos paneles. El panel izquierdo muestra los archivos locales y el panel derecho muestra los archivos en el servidor.
+* Navega hasta el archivo CSV en el panel derecho.
+* Arrastra y suelta el archivo CSV desde el panel derecho al panel izquierdo en la ubicación deseada en tu máquina local.
+
+![image](https://github.com/user-attachments/assets/7f7b834e-9058-40a9-8f0c-c25bbec12fa2)
+
+4. Ingresar la contraseña:
+* Nos pedirá la contraseña del usuario en el servidor. Ingresar la contraseña y presionar Enter.
+
+![image](https://github.com/user-attachments/assets/64b470b1-48bb-4932-b590-ce4ccde337c9)
+
+![image](https://github.com/user-attachments/assets/e86320ba-ac3e-47ce-9e75-2b6c314aa3e9)
+
+## Abrir el Archivo CSV en Windows (Excel)
+1. Abrir el archivo CSV en Excel:
+* Abrir Microsoft Excel en la máquina local.
+* Seleccionar "Archivo" > "Abrir" y navegar hasta la ubicación donde se guardo el archivo CSV.
+* Seleccionar el archivo CSV y ábrirlo.
+* Excel debería mostrar los datos correctamente separados por punto y coma (;).
+![image](https://github.com/user-attachments/assets/8d7e1c7f-5c39-4f87-a449-9abd9c9f31d2)
