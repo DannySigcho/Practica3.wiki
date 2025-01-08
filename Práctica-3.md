@@ -19,6 +19,9 @@ El menú está diseñado para ser fácil de usar, permitiendo al usuario selecci
 Abrimos el editor de texto favorito **VIM** o **NANO**
 `nano practica 3`
 `vim practica 3`
+![image](https://github.com/user-attachments/assets/52a6155b-463d-4597-acf0-db20be542789)
+![image](https://github.com/user-attachments/assets/e3487726-12ff-4478-a812-8f6535079c6b)
+![image](https://github.com/user-attachments/assets/b8a8134f-7311-453c-8414-41c234f1f700)
 ## Explicación del script:
 1. Verificación del archivo `logs.csv`
 * El script verifica si el archivo `logs.csv` existe. Si no existe, muestra un mensaje de error y sale.
@@ -46,4 +49,4 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 * Ejecutar el script con el siguiente comando:
 `./menu.sh`
 ## Transferir el Archivo CSV Fuera del Servidor
-![image](https://github.com/user-attachments/assets/d81ce4df-205f-4c86-96d6-a1096d1b6c81)
+
