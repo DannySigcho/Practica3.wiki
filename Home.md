@@ -1,1 +1,1 @@
-Practica 3
+Welcome to the Linux-Scripts wiki!
