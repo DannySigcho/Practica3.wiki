@@ -1,1 +1,0 @@
-[Resumen](https://github.com/JoFNAr/Linux-Scripts.wiki.git)# yufvvyt65r7g7ryf6ds4dguyh8t6r5d
