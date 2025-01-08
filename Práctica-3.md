@@ -37,12 +37,12 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 * La opción 9 permite salir del menú.
 ## Cómo usar el script:
 1. Guardar el script:
-* Guarda el script en un archivo, por ejemplo, `menu.sh`.
+* Guardar el script en un archivo, por ejemplo, `menu.sh`.
 2. Dar permisos de ejecución:
-* Abre una terminal y navega hasta el directorio donde guardaste el archivo `menu.sh`.
-* Ejecuta el siguiente comando para dar permisos de ejecución al script:
+* Abrir una terminal y navegar hasta el directorio donde se guardo el archivo `menu.sh`.
+* Ejecutar el siguiente comando para dar permisos de ejecución al script:
 `chmod +x menu.sh`
 ## Ejecutar el script:
-* Ejecuta el script con el siguiente comando:
+* Ejecutar el script con el siguiente comando:
 `./menu.sh`
 ## Transferir el Archivo CSV Fuera del Servidor
