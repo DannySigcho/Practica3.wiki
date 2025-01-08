@@ -56,6 +56,7 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 ## Ejecutar el script:
 * Ejecutar el script con el siguiente comando:
 `./practica3.sh`
+
 ![image](https://github.com/user-attachments/assets/9d0ee051-8ea2-4fb4-bf68-28587274dbae)
 
 ## Transferir el Archivo CSV Fuera del Servidor
