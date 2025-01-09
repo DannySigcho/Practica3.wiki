@@ -1,5 +1,5 @@
 # **Resumen**
-Menú interactivo para administrar usuarios y grupos en el sistema, así como para procesar un archivo **logs.csv**. Las opciones del menú permiten listar usuarios y grupos existentes, mostrar terminales disponibles, verificar la pertenencia de usuarios a grupos y viceversa, y obtener información detallada sobre un usuario específico. Además, el script filtra valores únicos de "Nombre completo de usuario", "Nombre de evento" e "Dirección IP" del archivo **logs.csv**, y genera un archivo CSV con los eventos y marcas de tiempo de un usuario seleccionado, el cual puede ser transferido fuera del servidor para su visualización en Excel.
+El trabajo consiste en un Menú interactivo para administrar usuarios y grupos en el sistema, así mismo con la función de procesar un archivo logs.csv. Las opciones del menú permiten listar usuarios y grupos existentes, mostrar terminales disponibles, verificar la pertenencia de usuarios a grupos, viceversa y obtener información detallada sobre un usuario específico. Además, el script filtra valores únicos de "Nombre completo de usuario", "Nombre de evento" y "Dirección IP" del archivo logs.csv y genera un archivo CSV con los eventos y marcas de tiempo de un usuario seleccionado, el cual puede ser transferido fuera del servidor para su visualización en Excel.
 # **Introducción**
 Este script bash proporciona un menú interactivo diseñado para la administración de usuarios y grupos en el sistema, así como para el procesamiento de datos contenidos en un archivo logs.csv. El script utiliza **AWK**, una poderosa herramienta de procesamiento de texto y reportes en Unix/Linux, para filtrar y manipular datos de manera eficiente. **AWK** es especialmente útil para extraer y procesar información de archivos estructurados, como logs.csv, permitiendo filtrar valores únicos y generar informes personalizados. En este menú, **AWK** se emplea para obtener listas de "Nombre completo de usuario", "Nombre de evento" e "Dirección IP" sin duplicados, y para generar un archivo CSV con eventos y marcas de tiempo específicos de un usuario seleccionado.
 
@@ -8,8 +8,7 @@ Además de las funcionalidades de **AWK**, el script incluye opciones para lista
 El menú está diseñado para ser fácil de usar, permitiendo al usuario seleccionar opciones mediante la entrada desde el teclado y validando la existencia de usuarios y grupos antes de realizar cualquier acción. Una vez generado, el archivo CSV puede ser transferido fuera del servidor y abierto en Microsoft Excel para su visualización y análisis.
 # **Objetivos**
 ## Objetivo General
-* Desarrollar script en bash dentro del entorno de Linux para la automatización de tareas de procesamiento de texto y extracción de información 
-  del sistema.
+* Desarrollar un script en bash dentro del entorno de Linux para la automatización de tareas de procesamiento de texto y extracción de información del sistema.
 ## Objetivos Específicos
 * Automatizar la extracción y visualización de información de texto mediante scripts.
 * Evaluar un correcto funcionamiento de scripts desarrollados en bash aplicando criterios de adaptabilidad a cambios futuros.
@@ -60,7 +59,7 @@ Abrimos el editor de texto favorito **VIM** o **NANO**
 ![image](https://github.com/user-attachments/assets/9d0ee051-8ea2-4fb4-bf68-28587274dbae)
 
 ## Transferir el Archivo CSV Fuera del Servidor
-Para transferir el archivo CSV generado fuera del servidor, Tenemos dos opciones usar **scp** o **MobaXterm**.
+Para transferir el archivo CSV generado fuera del servidor tenemos dos opciones usar **scp o MobaXterm**.
 ## Usando MobaXterm
 1. Abrir MobaXterm:
 
@@ -110,3 +109,5 @@ Abrir MobaXterm en la máquina local.
 4. **Seguridad**: Considerar aspectos de seguridad, como evitar la exposición de información sensible y asegurarse de que las operaciones que requieren privilegios de administrador se realicen de manera segura.
 # Referencias
 * [1] D. Lemonaki, «The Linux AWK Command – Linux and Unix Usage Syntax Examples», freeCodeCamp.org, 12 de octubre de 2021. https://www.freecodecamp.org/news/the-linux-awk-command-linux-and-unix-usage-syntax-examples/
+* Vinuesa, J. Curso avanzado de programación AWK y Bash para bioinformática. Recuperado el 7 de enero de 2025, de [https://vinuesa.github.io/intro2linux/index.html](https://vinuesa.github.io/intro2linux/index.html)
+* UPM. Programación con Bash. Recuperado el 7 de enero de 2025, de [https://blogs.upm.es/estudiaciencia/programacion-con-bash/](https://blogs.upm.es/estudiaciencia/programacion-con-bash/)
