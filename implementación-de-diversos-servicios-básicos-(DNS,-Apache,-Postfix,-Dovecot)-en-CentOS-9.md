@@ -96,6 +96,9 @@ mail IN A       192.168.18.21`
 > sudo systemctl start httpd
 > sudo systemctl enable httpd
 ### Probar el sitio web:
+* 
+![image](https://github.com/user-attachments/assets/a169e8d5-279f-4600-b162-d06e758d5750)
+
 ## Paso 4: Instalar y configurar un servidor de correo (Postfix y Dovecot)
 ### Instalar Postfix y Dovecot:
 > sudo dnf install -y postfix dovecot
